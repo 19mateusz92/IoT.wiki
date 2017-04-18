@@ -13,6 +13,16 @@ Potrzebne elementy:
 11. Przekaźnik Songle SRD-05VDC-SL-C 
 12. Czujnik dymu
 13. Rezystory 470 [Ohm] lub 1 [kOhm]
+
+POTRZEBNE DO ETAP II:
+1. Czujnik dymu (alternatywnie konwerter DAC)
+2. Przełącznik 230V (możliwe, że będzie potrzebny tranzystor)
+3. Kabel na 230V
+4. Gnizado
+5. Wtyczka
+6. Kable Męsko-żeńskie (10 szt.)
+7. Zasilacz
+
 Założenia:
 
 1. Reverse SSH
